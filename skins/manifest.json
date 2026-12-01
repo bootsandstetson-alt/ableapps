@@ -30,6 +30,16 @@
       "download": "https://fireitup.pages.dev/skins/packs/rainforest.fiu",
       "bytes": 705968,
       "sha256": "c047a5e45384d300930e0a90191132ed3b15145a33e1b4f526fadbfe010958ca"
+    },
+    {
+      "id": "campfire_log_test",
+      "name": "Campfire (Log Button Test)",
+      "version": 1,
+      "minAppVersion": 64,
+      "preview": "https://fireitup.pages.dev/skins/previews/campfire_log_test.webp",
+      "download": "https://fireitup.pages.dev/skins/packs/campfire_log_test.fiu",
+      "bytes": 867993,
+      "sha256": "ecf5ab17e9b47e645cc9e6e26ba9ac6b3dfd628c043d5cdc9c4773dca475f014"
     }
   ]
 }
