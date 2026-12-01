@@ -27,6 +27,35 @@
           "sha256": "6ebb6bb288f20f3ae8d004d3c2ca27697da27c037d75e81a60e2a6a663f95425"
         }
       }
+    },
+    "kokoro-en-us-heart-michael-v1": {
+      "version": 1,
+      "displayName": "American English",
+      "runtime": "sherpa-kokoro-en-us-v1",
+      "minAppVersionCode": 60,
+      "minAndroidApi": 26,
+      "download": "https://fireitup.pages.dev/voices/packs/kokoro-en-us-heart-michael-v1.zip",
+      "bytes": 91597915,
+      "sha256": "bedd821c8fde6d6a01f5b35c1c411eb752b44c47efe24cb95d7ef7f758a03481",
+      "installedBytes": 121203204,
+      "files": {
+        "model.int8.onnx": {
+          "bytes": 114201152,
+          "sha256": "1fdff090474e4b0d3bc660519d5681e9e44fb3aa0f82e221cb7181623d3533c8"
+        },
+        "voices.bin": {
+          "bytes": 1044480,
+          "sha256": "991df028fcc43da66212711df84414110a168afb06a8f257ca8cbac2e0a1ef0e"
+        },
+        "tokens.txt": {
+          "bytes": 687,
+          "sha256": "6ebb6bb288f20f3ae8d004d3c2ca27697da27c037d75e81a60e2a6a663f95425"
+        },
+        "lexicon-us-en.txt": {
+          "bytes": 5956885,
+          "sha256": "7daaab53a181be9885b853a8582bf1838186317e5dadacbcef9c426d6fa0da14"
+        }
+      }
     }
   },
   "voices": [
@@ -46,6 +75,24 @@
       "speaker": 26,
       "pack": "kokoro-en-gb-v1",
       "preview": "https://fireitup.pages.dev/voices/previews/george.mp3",
+      "version": 1
+    },
+    {
+      "id": "heart",
+      "name": "Heart",
+      "locale": "en-US",
+      "speaker": 0,
+      "pack": "kokoro-en-us-heart-michael-v1",
+      "preview": "https://fireitup.pages.dev/voices/previews/heart.mp3",
+      "version": 1
+    },
+    {
+      "id": "michael",
+      "name": "Michael",
+      "locale": "en-US",
+      "speaker": 1,
+      "pack": "kokoro-en-us-heart-michael-v1",
+      "preview": "https://fireitup.pages.dev/voices/previews/michael.mp3",
       "version": 1
     }
   ],
