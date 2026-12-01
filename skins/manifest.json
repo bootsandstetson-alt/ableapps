@@ -170,6 +170,66 @@
       "download": "https://fireitup.pages.dev/skins/packs/king_jesus-v1.fiu",
       "bytes": 1178581,
       "sha256": "b50dffe2a357ade42f1a85dc0e0dfc5f94b9ca5a0d2a4da0327a3deb645496ab"
+    },
+    {
+      "id": "river_of_life",
+      "name": "River of Life",
+      "version": 1,
+      "minAppVersion": 66,
+      "preview": "https://fireitup.pages.dev/skins/previews/river_of_life-v1.webp",
+      "download": "https://fireitup.pages.dev/skins/packs/river_of_life-v1.fiu",
+      "bytes": 1263462,
+      "sha256": "743e048a5f1819e0456eb6335964e120adc487c5dfc2d0d29bc5cd136ab8516a"
+    },
+    {
+      "id": "jerusalem",
+      "name": "Jerusalem",
+      "version": 1,
+      "minAppVersion": 66,
+      "preview": "https://fireitup.pages.dev/skins/previews/jerusalem-v1.webp",
+      "download": "https://fireitup.pages.dev/skins/packs/jerusalem-v1.fiu",
+      "bytes": 1203792,
+      "sha256": "658cf806967390858a4ed76fbeb4aadf5af02efe3fe3fb97666c0959f4b81fd0"
+    },
+    {
+      "id": "cairo_pyramids",
+      "name": "Cairo & the Pyramids",
+      "version": 1,
+      "minAppVersion": 66,
+      "preview": "https://fireitup.pages.dev/skins/previews/cairo_pyramids-v1.webp",
+      "download": "https://fireitup.pages.dev/skins/packs/cairo_pyramids-v1.fiu",
+      "bytes": 1373460,
+      "sha256": "8172bd1e6e43efc9433331ee4ea5c73dab70f8aeedd62e9e8923622d1bfb7c2b"
+    },
+    {
+      "id": "diamond_mine",
+      "name": "Diamond Mine",
+      "version": 1,
+      "minAppVersion": 66,
+      "preview": "https://fireitup.pages.dev/skins/previews/diamond_mine-v1.webp",
+      "download": "https://fireitup.pages.dev/skins/packs/diamond_mine-v1.fiu",
+      "bytes": 1218038,
+      "sha256": "bbc426a7350968b3e247766146c92c74b00d940cc285c608b1ca1040c7cb745c"
+    },
+    {
+      "id": "australian_outback",
+      "name": "Australian Outback",
+      "version": 1,
+      "minAppVersion": 66,
+      "preview": "https://fireitup.pages.dev/skins/previews/australian_outback-v1.webp",
+      "download": "https://fireitup.pages.dev/skins/packs/australian_outback-v1.fiu",
+      "bytes": 1309478,
+      "sha256": "20f456a10e1588744e46c930f4c7b14a0abcb2351bb1fe0cf7173ac88b23f817"
+    },
+    {
+      "id": "everest_skiing",
+      "name": "Everest & Skiing",
+      "version": 1,
+      "minAppVersion": 66,
+      "preview": "https://fireitup.pages.dev/skins/previews/everest_skiing-v1.webp",
+      "download": "https://fireitup.pages.dev/skins/packs/everest_skiing-v1.fiu",
+      "bytes": 1246495,
+      "sha256": "d66827a140904d1ecc99a878984de7ae85ee917689e07de7b163a8dcdba7fd0f"
     }
   ]
 }
