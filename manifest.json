@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "skins": [
+    {
+      "id": "gold_stack_amplifier",
+      "name": "Gold Stack",
+      "version": 1,
+      "minAppVersion": 61,
+      "preview": "https://fireitup.pages.dev/skins/previews/gold_stack.webp",
+      "download": "https://fireitup.pages.dev/skins/packs/gold_stack.fiu",
+      "bytes": 3454951,
+      "sha256": "6c5b4b327b07ddf27910100594585287124d57d7200359e44d4831414d97d2aa"
+    },
+    {
+      "id": "electric_jewel",
+      "name": "Electric Jewel",
+      "version": 1,
+      "minAppVersion": 61,
+      "preview": "https://fireitup.pages.dev/skins/previews/electric_jewel.webp",
+      "download": "https://fireitup.pages.dev/skins/packs/electric_jewel.fiu",
+      "bytes": 369857,
+      "sha256": "deb0399414815451609a7ffd23308172600ff60c0e75ad44b81fc68242051e82"
+    },
+    {
+      "id": "rainforest",
+      "name": "Rainforest",
+      "version": 1,
+      "minAppVersion": 61,
+      "preview": "https://fireitup.pages.dev/skins/previews/rainforest.webp",
+      "download": "https://fireitup.pages.dev/skins/packs/rainforest.fiu",
+      "bytes": 705968,
+      "sha256": "c047a5e45384d300930e0a90191132ed3b15145a33e1b4f526fadbfe010958ca"
+    }
+  ]
+}
