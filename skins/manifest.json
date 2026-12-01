@@ -44,62 +44,62 @@
     {
       "id": "aquarium",
       "name": "Aquarium",
-      "version": 2,
+      "version": 3,
       "minAppVersion": 66,
-      "download": "https://fireitup.pages.dev/skins/packs/aquarium.fiu",
-      "preview": "https://fireitup.pages.dev/skins/previews/aquarium.webp",
-      "bytes": 575424,
-      "sha256": "2b0db24996f3d831a54e65de6e05264120be1ab1999ef91c6d4a147e5a9ef03f"
+      "download": "https://fireitup.pages.dev/skins/packs/aquarium-v3.fiu",
+      "preview": "https://fireitup.pages.dev/skins/previews/aquarium-v3.webp",
+      "bytes": 722855,
+      "sha256": "ad6f5e6b70679db4ae0deaf82b05e1a2abd5b831f33bbbf5cbfee5cd99a3b886"
     },
     {
       "id": "rainy_day",
       "name": "Rainy Day",
-      "version": 2,
+      "version": 3,
       "minAppVersion": 66,
-      "download": "https://fireitup.pages.dev/skins/packs/rainy_day.fiu",
-      "preview": "https://fireitup.pages.dev/skins/previews/rainy_day.webp",
-      "bytes": 705009,
-      "sha256": "7a12969490f9fc5b7a1a2725a7bcd201537033623b4cdc76c1a80e4fcfa35a2b"
+      "download": "https://fireitup.pages.dev/skins/packs/rainy_day-v3.fiu",
+      "preview": "https://fireitup.pages.dev/skins/previews/rainy_day-v3.webp",
+      "bytes": 878648,
+      "sha256": "4814cc2e8f98fa74b7ec0358933d2545ba52ff563431e19c0e09c91175d5d572"
     },
     {
       "id": "flight_attendant",
       "name": "Flight Attendant",
-      "version": 2,
+      "version": 3,
       "minAppVersion": 66,
-      "download": "https://fireitup.pages.dev/skins/packs/flight_attendant.fiu",
-      "preview": "https://fireitup.pages.dev/skins/previews/flight_attendant.webp",
-      "bytes": 540280,
-      "sha256": "19051412da09e08b96761092a453cfd46bbd28b1d27da479f162ac2603108738"
+      "download": "https://fireitup.pages.dev/skins/packs/flight_attendant-v3.fiu",
+      "preview": "https://fireitup.pages.dev/skins/previews/flight_attendant-v3.webp",
+      "bytes": 696365,
+      "sha256": "4d180af72ba5eaf21c1cdf284618c823a2877b405b745e8875ac6150a6ded4ea"
     },
     {
       "id": "beat_maker",
       "name": "Beat Maker",
-      "version": 2,
+      "version": 3,
       "minAppVersion": 66,
-      "download": "https://fireitup.pages.dev/skins/packs/beat_maker.fiu",
-      "preview": "https://fireitup.pages.dev/skins/previews/beat_maker.webp",
-      "bytes": 562280,
-      "sha256": "99196ef58f0c8884d18f47e2f101e989ea57a1af5e0c1ecb3304ad03746f12dc"
+      "download": "https://fireitup.pages.dev/skins/packs/beat_maker-v3.fiu",
+      "preview": "https://fireitup.pages.dev/skins/previews/beat_maker-v3.webp",
+      "bytes": 721656,
+      "sha256": "43b9525c563f224d90e97d670f047aef8b35d4b994ec08a1126def452ed0af96"
     },
     {
       "id": "cat_lover",
       "name": "Cat Lover",
-      "version": 2,
+      "version": 3,
       "minAppVersion": 66,
-      "download": "https://fireitup.pages.dev/skins/packs/cat_lover.fiu",
-      "preview": "https://fireitup.pages.dev/skins/previews/cat_lover.webp",
-      "bytes": 993896,
-      "sha256": "97ff7c723977906adba23771030e5cc3c19269edba08f779490704c09f48b17e"
+      "download": "https://fireitup.pages.dev/skins/packs/cat_lover-v3.fiu",
+      "preview": "https://fireitup.pages.dev/skins/previews/cat_lover-v3.webp",
+      "bytes": 1315841,
+      "sha256": "ccec607b0088bda9e90585880891eddd513fb2c85148ac8efaa45dce19978269"
     },
     {
       "id": "mountain_climber",
       "name": "Mountain Climber",
-      "version": 2,
+      "version": 3,
       "minAppVersion": 66,
-      "download": "https://fireitup.pages.dev/skins/packs/mountain_climber.fiu",
-      "preview": "https://fireitup.pages.dev/skins/previews/mountain_climber.webp",
-      "bytes": 707200,
-      "sha256": "1a459acfbdae843446553ea3248e12c5b78c5412b77082b1330dcd3e2ba14c05"
+      "download": "https://fireitup.pages.dev/skins/packs/mountain_climber-v3.fiu",
+      "preview": "https://fireitup.pages.dev/skins/previews/mountain_climber-v3.webp",
+      "bytes": 895240,
+      "sha256": "40fc4e626afd5efd0953a161a89322266dc0fa77e6e2eb6f6ab2c6bce9942932"
     }
   ]
 }
