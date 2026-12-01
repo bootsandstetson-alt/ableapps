@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "packs": {
+    "kokoro-en-gb-v1": {
+      "bytes": 116661062,
+      "sha256": "1d1af6a29472eb732a4cafb6129126da2ca8ae9cc00e7dd6c0ac5479e28b57f2",
+      "download": "https://fireitup.pages.dev/voices/packs/kokoro-en-gb-v1.zip",
+      "installedBytes": 148771275
+    }
+  },
+  "voices": [
+    {
+      "id": "emma",
+      "name": "Emma",
+      "locale": "en-GB",
+      "speaker": 21,
+      "pack": "kokoro-en-gb-v1",
+      "preview": "https://fireitup.pages.dev/voices/previews/emma.mp3"
+    },
+    {
+      "id": "george",
+      "name": "George",
+      "locale": "en-GB",
+      "speaker": 26,
+      "pack": "kokoro-en-gb-v1",
+      "preview": "https://fireitup.pages.dev/voices/previews/george.mp3"
+    }
+  ]
+}
