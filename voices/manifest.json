@@ -1,0 +1,53 @@
+{
+  "packs": {
+    "kokoro-en-gb-v1": {
+      "bytes": 116661062,
+      "sha256": "1d1af6a29472eb732a4cafb6129126da2ca8ae9cc00e7dd6c0ac5479e28b57f2",
+      "download": "https://fireitup.pages.dev/voices/packs/kokoro-en-gb-v1.zip",
+      "installedBytes": 148771275,
+      "version": 1,
+      "runtime": "sherpa-kokoro-en-gb-v1",
+      "minAppVersionCode": 58,
+      "minAndroidApi": 26,
+      "files": {
+        "model.int8.onnx": {
+          "bytes": 114202993,
+          "sha256": "75635ea3b85a32d00094dcdd61a258aba87c160f7c264c304a7b3ae9d734195e"
+        },
+        "voices.bin": {
+          "bytes": 28200960,
+          "sha256": "1c5a5b983d3d50d8586d437a51f3faa2da7919ce76a013c081e65671a3447c29"
+        },
+        "lexicon-gb-en.txt": {
+          "bytes": 6366635,
+          "sha256": "c4cbb37316f62210dff52718a7afcaae24f50c032cc75ab47ae67b831d1049e7"
+        },
+        "tokens.txt": {
+          "bytes": 687,
+          "sha256": "6ebb6bb288f20f3ae8d004d3c2ca27697da27c037d75e81a60e2a6a663f95425"
+        }
+      }
+    }
+  },
+  "voices": [
+    {
+      "id": "emma",
+      "name": "Emma",
+      "locale": "en-GB",
+      "speaker": 21,
+      "pack": "kokoro-en-gb-v1",
+      "preview": "https://fireitup.pages.dev/voices/previews/emma.mp3",
+      "version": 1
+    },
+    {
+      "id": "george",
+      "name": "George",
+      "locale": "en-GB",
+      "speaker": 26,
+      "pack": "kokoro-en-gb-v1",
+      "preview": "https://fireitup.pages.dev/voices/previews/george.mp3",
+      "version": 1
+    }
+  ],
+  "schemaVersion": 1
+}
