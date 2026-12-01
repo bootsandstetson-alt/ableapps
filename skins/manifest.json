@@ -100,6 +100,66 @@
       "preview": "https://fireitup.pages.dev/skins/previews/mountain_climber-v3.webp",
       "bytes": 895240,
       "sha256": "40fc4e626afd5efd0953a161a89322266dc0fa77e6e2eb6f6ab2c6bce9942932"
+    },
+    {
+      "id": "dog_lover",
+      "name": "Dog Lover",
+      "version": 1,
+      "minAppVersion": 66,
+      "preview": "https://fireitup.pages.dev/skins/previews/dog_lover.webp",
+      "download": "https://fireitup.pages.dev/skins/packs/dog_lover.fiu",
+      "bytes": 2315529,
+      "sha256": "8573579c475ed801714408ffc216f8c5a191499cfddb10bd7df7a1e98511231f"
+    },
+    {
+      "id": "pilot",
+      "name": "Pilot",
+      "version": 1,
+      "minAppVersion": 66,
+      "preview": "https://fireitup.pages.dev/skins/previews/pilot.webp",
+      "download": "https://fireitup.pages.dev/skins/packs/pilot.fiu",
+      "bytes": 1499104,
+      "sha256": "6291a91fa3524290a848e92d69730b7eee87ccfbaf70af3b450b9c7ad773e40e"
+    },
+    {
+      "id": "bartender",
+      "name": "Bartender",
+      "version": 1,
+      "minAppVersion": 66,
+      "preview": "https://fireitup.pages.dev/skins/previews/bartender.webp",
+      "download": "https://fireitup.pages.dev/skins/packs/bartender.fiu",
+      "bytes": 2070432,
+      "sha256": "adc8eaaee7e6aa8ee6662383882e7dc5075b7d4a9cbe40fb95ae82714998fe85"
+    },
+    {
+      "id": "hiker",
+      "name": "Hiker",
+      "version": 1,
+      "minAppVersion": 66,
+      "preview": "https://fireitup.pages.dev/skins/previews/hiker.webp",
+      "download": "https://fireitup.pages.dev/skins/packs/hiker.fiu",
+      "bytes": 2268689,
+      "sha256": "2175e3c39dff7cf07c2b2905a564f6ea3100b63dd0e40d9f2092938149a8a164"
+    },
+    {
+      "id": "dentist",
+      "name": "Dentist",
+      "version": 1,
+      "minAppVersion": 66,
+      "preview": "https://fireitup.pages.dev/skins/previews/dentist.webp",
+      "download": "https://fireitup.pages.dev/skins/packs/dentist.fiu",
+      "bytes": 1398542,
+      "sha256": "5a3cc4459bc424d89822eeadfa163f297285a0e3d34879ccf60b2a03061749a8"
+    },
+    {
+      "id": "ninja",
+      "name": "Ninja",
+      "version": 1,
+      "minAppVersion": 66,
+      "preview": "https://fireitup.pages.dev/skins/previews/ninja.webp",
+      "download": "https://fireitup.pages.dev/skins/packs/ninja.fiu",
+      "bytes": 2138524,
+      "sha256": "1ba6cd9c7f4f4a723649273314e344540ecf0033572db83ca1ead8bd54acd8ee"
     }
   ]
 }
