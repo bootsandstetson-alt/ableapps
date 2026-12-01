@@ -160,6 +160,16 @@
       "download": "https://fireitup.pages.dev/skins/packs/ninja.fiu",
       "bytes": 2138524,
       "sha256": "1ba6cd9c7f4f4a723649273314e344540ecf0033572db83ca1ead8bd54acd8ee"
+    },
+    {
+      "id": "king_jesus",
+      "name": "King Jesus",
+      "version": 1,
+      "minAppVersion": 66,
+      "preview": "https://fireitup.pages.dev/skins/previews/king_jesus-v1.webp",
+      "download": "https://fireitup.pages.dev/skins/packs/king_jesus-v1.fiu",
+      "bytes": 1178581,
+      "sha256": "b50dffe2a357ade42f1a85dc0e0dfc5f94b9ca5a0d2a4da0327a3deb645496ab"
     }
   ]
 }
