@@ -580,6 +580,17 @@
       "download": "https://fireitup.pages.dev/skins/packs/mexican_peso-v1.fiu",
       "bytes": 1237553,
       "sha256": "162ab00365e71cf48da96be8a904c82c5bf5ef135fa50d7edc2d3babf5a82ba7"
+    },
+    {
+      "id": "extreme_image_limousine",
+      "name": "Extreme Image Limousine Service",
+      "category": "Travel & Transportation",
+      "version": 1,
+      "minAppVersion": 83,
+      "preview": "https://fireitup.pages.dev/skins/previews/extreme_image_limousine.webp",
+      "download": "https://fireitup.pages.dev/skins/packs/extreme_image_limousine.fiu",
+      "bytes": 274752,
+      "sha256": "660b2ebe15d143d8f80c8cf859838fd93e28b41c3331ed5b5da4bd1b8a9500c7"
     }
   ]
 }
