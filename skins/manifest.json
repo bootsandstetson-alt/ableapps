@@ -591,6 +591,17 @@
       "download": "https://fireitup.pages.dev/skins/packs/extreme_image_limousine.fiu",
       "bytes": 274752,
       "sha256": "660b2ebe15d143d8f80c8cf859838fd93e28b41c3331ed5b5da4bd1b8a9500c7"
+    },
+    {
+      "id": "killer_clown",
+      "name": "Killer Clown",
+      "version": 1,
+      "minAppVersion": 84,
+      "category": "Fantasy & Imagination",
+      "preview": "https://fireitup.pages.dev/skins/previews/killer_clown_v1.webp",
+      "download": "https://fireitup.pages.dev/skins/packs/killer_clown_v1.fiu",
+      "bytes": 276104,
+      "sha256": "28b06e4430c85b75a31d72fb8b878f373b727deeacde8bfbc392eec78c914150"
     }
   ]
 }
