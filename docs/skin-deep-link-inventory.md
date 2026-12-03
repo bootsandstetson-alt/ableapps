@@ -1,0 +1,64 @@
+# Website skin deep links
+
+Build 87 integration baseline (HQ-reported physical test). All URLs below use exact catalog IDs. Website fallback pages do not deliver skin packages. Existing endpoints and association unchanged. Production and physical acceptance pending.
+
+- Gold Stack: https://fireituptech.com/skins/gold_stack_amplifier
+- Electric Jewel: https://fireituptech.com/skins/electric_jewel
+- Rainforest: https://fireituptech.com/skins/rainforest
+- Campfire (Log Button Test): https://fireituptech.com/skins/campfire_log_test
+- Aquarium: https://fireituptech.com/skins/aquarium
+- Rainy Day: https://fireituptech.com/skins/rainy_day
+- Flight Attendant: https://fireituptech.com/skins/flight_attendant
+- Beat Maker: https://fireituptech.com/skins/beat_maker
+- Cat Lover: https://fireituptech.com/skins/cat_lover
+- Mountain Climber: https://fireituptech.com/skins/mountain_climber
+- Dog Lover: https://fireituptech.com/skins/dog_lover
+- Pilot: https://fireituptech.com/skins/pilot
+- Bartender: https://fireituptech.com/skins/bartender
+- Hiker: https://fireituptech.com/skins/hiker
+- Dentist: https://fireituptech.com/skins/dentist
+- Ninja: https://fireituptech.com/skins/ninja
+- King Jesus: https://fireituptech.com/skins/king_jesus
+- River of Life: https://fireituptech.com/skins/river_of_life
+- Jerusalem: https://fireituptech.com/skins/jerusalem
+- Cairo & the Pyramids: https://fireituptech.com/skins/cairo_pyramids
+- Diamond Mine: https://fireituptech.com/skins/diamond_mine
+- Australian Outback: https://fireituptech.com/skins/australian_outback
+- Everest & Skiing: https://fireituptech.com/skins/everest_skiing
+- Grand Canyon: https://fireituptech.com/skins/grand_canyon
+- Eiffel Tower: https://fireituptech.com/skins/eiffel_tower
+- London, England: https://fireituptech.com/skins/london_england
+- Great Wall of China: https://fireituptech.com/skins/great_wall_china
+- Russia: https://fireituptech.com/skins/russia
+- Switzerland: https://fireituptech.com/skins/switzerland
+- Everglades: https://fireituptech.com/skins/everglades
+- Florida Keys: https://fireituptech.com/skins/florida_keys
+- New York: https://fireituptech.com/skins/new_york
+- Washington, DC: https://fireituptech.com/skins/washington_dc
+- Powerboats: https://fireituptech.com/skins/powerboats
+- Water Skiing: https://fireituptech.com/skins/water_skiing
+- Sailplane Gliders: https://fireituptech.com/skins/sailplane_gliders
+- Ultralight Aircraft: https://fireituptech.com/skins/ultralight_aircraft
+- Paragliding: https://fireituptech.com/skins/paragliding
+- Parachutes: https://fireituptech.com/skins/parachutes
+- Warbirds: https://fireituptech.com/skins/warbirds
+- Armor Museum: https://fireituptech.com/skins/armor_museum
+- Soldiers: https://fireituptech.com/skins/soldiers
+- Maze: https://fireituptech.com/skins/maze
+- Sudoku: https://fireituptech.com/skins/sudoku
+- British Invasion Guitars: https://fireituptech.com/skins/british_invasion
+- Drummers: https://fireituptech.com/skins/drummers
+- Keyboard Players: https://fireituptech.com/skins/keyboard_players
+- Singers: https://fireituptech.com/skins/singers
+- Bicycles: https://fireituptech.com/skins/bicycles
+- Skateboards: https://fireituptech.com/skins/skateboards
+- Roller Skating: https://fireituptech.com/skins/roller_skating
+- Roller Derby: https://fireituptech.com/skins/roller_derby
+- Demolition Derby: https://fireituptech.com/skins/demolition_derby
+- Stock Car Racing: https://fireituptech.com/skins/stock_car_racing
+- US Dollar: https://fireituptech.com/skins/us_dollar
+- British Pound: https://fireituptech.com/skins/british_pound
+- Japanese Yen: https://fireituptech.com/skins/japanese_yen
+- Mexican Peso: https://fireituptech.com/skins/mexican_peso
+- Extreme Image Limousine Service: https://fireituptech.com/skins/extreme_image_limousine
+- Killer Clown: https://fireituptech.com/skins/killer_clown
