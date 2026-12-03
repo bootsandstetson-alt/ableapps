@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.checklisthub.goodmorning",
+      "sha256_cert_fingerprints": [
+        "3A:E8:A3:31:6C:8F:0A:1A:B6:64:C1:FB:36:76:05:70:60:C4:82:E7:DD:AD:74:59:D5:53:81:13:24:B5:DB:30"
+      ]
+    }
+  }
+]
