@@ -544,42 +544,42 @@
     {
       "id": "us_dollar",
       "name": "US Dollar",
-      "version": 1,
-      "minAppVersion": 66,
-      "preview": "https://fireitup.pages.dev/skins/previews/us_dollar-v1.webp",
-      "download": "https://fireitup.pages.dev/skins/packs/us_dollar-v1.fiu",
-      "bytes": 1343522,
-      "sha256": "3f526adc9e68dce3330e2672dabbce2af4225995f613895e2c09eca425b65e3a"
+      "version": 4,
+      "minAppVersion": 88,
+      "preview": "https://fireitup.pages.dev/skins/previews/us_dollar-v4.webp",
+      "download": "https://fireitup.pages.dev/skins/packs/us_dollar-v4.fiu",
+      "bytes": 643541,
+      "sha256": "8ac06238fa88013db4730715a839a29a8f6b141ad425c7295ef76ef8995bf61b"
     },
     {
       "id": "british_pound",
       "name": "British Pound",
-      "version": 1,
-      "minAppVersion": 66,
-      "preview": "https://fireitup.pages.dev/skins/previews/british_pound-v1.webp",
-      "download": "https://fireitup.pages.dev/skins/packs/british_pound-v1.fiu",
-      "bytes": 1256769,
-      "sha256": "0bcdbf823c17476995bc9cb8aad7b598b0b43524a176dfa45add8fd62f2ae07e"
+      "version": 4,
+      "minAppVersion": 88,
+      "preview": "https://fireitup.pages.dev/skins/previews/british_pound-v4.webp",
+      "download": "https://fireitup.pages.dev/skins/packs/british_pound-v4.fiu",
+      "bytes": 658365,
+      "sha256": "6c5cd547504ead30786140727f299f7cf990555f843d8764ee02924c1e84f283"
     },
     {
       "id": "japanese_yen",
       "name": "Japanese Yen",
-      "version": 1,
-      "minAppVersion": 66,
-      "preview": "https://fireitup.pages.dev/skins/previews/japanese_yen-v1.webp",
-      "download": "https://fireitup.pages.dev/skins/packs/japanese_yen-v1.fiu",
-      "bytes": 1311732,
-      "sha256": "e86b7797654550e02250906082280cec54e70279641638b3fcdc2997a1bf4da2"
+      "version": 4,
+      "minAppVersion": 88,
+      "preview": "https://fireitup.pages.dev/skins/previews/japanese_yen-v4.webp",
+      "download": "https://fireitup.pages.dev/skins/packs/japanese_yen-v4.fiu",
+      "bytes": 644261,
+      "sha256": "635c0d01f1199fe5a15d60fd05b2046f21d0490e3e315e3fb96512fb069a4cdc"
     },
     {
       "id": "mexican_peso",
       "name": "Mexican Peso",
-      "version": 1,
-      "minAppVersion": 66,
-      "preview": "https://fireitup.pages.dev/skins/previews/mexican_peso-v1.webp",
-      "download": "https://fireitup.pages.dev/skins/packs/mexican_peso-v1.fiu",
-      "bytes": 1237553,
-      "sha256": "162ab00365e71cf48da96be8a904c82c5bf5ef135fa50d7edc2d3babf5a82ba7"
+      "version": 4,
+      "minAppVersion": 88,
+      "preview": "https://fireitup.pages.dev/skins/previews/mexican_peso-v4.webp",
+      "download": "https://fireitup.pages.dev/skins/packs/mexican_peso-v4.fiu",
+      "bytes": 677418,
+      "sha256": "310cf3dcb8380cd391c3dfdb52347501a4617b0ee8fe34e2349e1686a8948dd1"
     },
     {
       "id": "extreme_image_limousine",
