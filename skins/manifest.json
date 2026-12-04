@@ -602,6 +602,46 @@
       "download": "https://fireitup.pages.dev/skins/packs/killer_clown_v1.fiu",
       "bytes": 276104,
       "sha256": "28b06e4430c85b75a31d72fb8b878f373b727deeacde8bfbc392eec78c914150"
+    },
+    {
+      "id": "immersive_recording_studio",
+      "name": "Professional Recording Studio",
+      "version": 1,
+      "minAppVersion": 90,
+      "preview": "https://fireitup.pages.dev/skins/previews/immersive_recording_studio-v1.webp",
+      "download": "https://fireitup.pages.dev/skins/packs/immersive_recording_studio-v1.fiu",
+      "bytes": 1080888,
+      "sha256": "c4760f8f4a64ffe78ed6848d9b5c91a520c68257c7b99c5e63ff3285b688ed25"
+    },
+    {
+      "id": "immersive_television_studio",
+      "name": "Television Studio",
+      "version": 1,
+      "minAppVersion": 90,
+      "preview": "https://fireitup.pages.dev/skins/previews/immersive_television_studio-v1.webp",
+      "download": "https://fireitup.pages.dev/skins/packs/immersive_television_studio-v1.fiu",
+      "bytes": 1128532,
+      "sha256": "af5a9a288fa1a6cdb767c9b5bca1478aa508c0f3dbd1a47956e016bde1434074"
+    },
+    {
+      "id": "immersive_vintage_television",
+      "name": "Vintage Television",
+      "version": 1,
+      "minAppVersion": 90,
+      "preview": "https://fireitup.pages.dev/skins/previews/immersive_vintage_television-v1.webp",
+      "download": "https://fireitup.pages.dev/skins/packs/immersive_vintage_television-v1.fiu",
+      "bytes": 1058199,
+      "sha256": "df08c124fa6ddf5c4612cae35157467045ee79f6fb10ee34bf5d6998f152e85b"
+    },
+    {
+      "id": "immersive_movie_set",
+      "name": "Movie Set",
+      "version": 1,
+      "minAppVersion": 90,
+      "preview": "https://fireitup.pages.dev/skins/previews/immersive_movie_set-v1.webp",
+      "download": "https://fireitup.pages.dev/skins/packs/immersive_movie_set-v1.fiu",
+      "bytes": 1224887,
+      "sha256": "b4dd958ca870548f5284485fe7bf59aee6f04db848a0f1940e7391a484a6bcb6"
     }
   ]
 }
