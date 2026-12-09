@@ -10,6 +10,26 @@
       "download": "https://fireitup.pages.dev/skins/packs/rainforest.fiu",
       "bytes": 705968,
       "sha256": "c047a5e45384d300930e0a90191132ed3b15145a33e1b4f526fadbfe010958ca"
+    },
+    {
+      "id": "river_of_life",
+      "name": "River of Life",
+      "version": 1,
+      "minAppVersion": 66,
+      "preview": "https://fireitup.pages.dev/skins/previews/river_of_life-v1.webp",
+      "download": "https://fireitup.pages.dev/skins/packs/river_of_life-v1.fiu",
+      "bytes": 1263462,
+      "sha256": "743e048a5f1819e0456eb6335964e120adc487c5dfc2d0d29bc5cd136ab8516a"
+    },
+    {
+      "id": "cat_lover",
+      "name": "Cat Lover",
+      "version": 3,
+      "minAppVersion": 66,
+      "download": "https://fireitup.pages.dev/skins/packs/cat_lover-v3.fiu",
+      "preview": "https://fireitup.pages.dev/skins/previews/cat_lover-v3.webp",
+      "bytes": 1315841,
+      "sha256": "ccec607b0088bda9e90585880891eddd513fb2c85148ac8efaa45dce19978269"
     }
   ]
 }
